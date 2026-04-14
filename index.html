@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ladies First</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page" id="login">
+    <h1>Ladies First 👑</h1>
+    <input id="luser" placeholder="Username">
+    <input id="lpass" type="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p onclick="show('register')">New user? Register</p>
+</div>
+
+<div class="page" id="register">
+    <h1>Register</h1>
+    <input id="ruser" placeholder="Username">
+    <input id="rpass" type="password" placeholder="Password">
+    <button onclick="registerUser()">Register</button>
+    <p onclick="show('login')">Back to Login</p>
+</div>
+
+<div class="page" id="home">
+    <h1>Welcome 💖</h1>
+    <button onclick="show('nani')">🌿 Nani’s Nuskes</button>
+    <button onclick="show('situations')">💍 Women Situations</button>
+    <button onclick="show('health')">🧠 Mental & Physical Health</button>
+    <button onclick="show('contacts')">📞 Emergency Contacts</button>
+    <button onclick="show('chatbot')">💬 Motivation Chatbot</button>
+</div>
+
+<div class="page" id="nani">
+    <h2>Nani’s Nuskes 🌿</h2>
+    <p>
+🌸 Period & Hormonal Comfort<br>
+• Warm water or herbal tea (ginger, chamomile, fennel)<br>
+• Heating pad / hot water bottle<br>
+• Turmeric milk before bed<br>
+• Light stretching or yoga<br><br>
+
+🌿 Digestion & Bloating<br>
+• Ajwain water after meals<br>
+• Ginger + lemon tea<br>
+• Buttermilk or yogurt<br><br>
+
+💆‍♀️ Skin & Hair Care<br>
+• Aloe vera gel for skin & scalp<br>
+• Coconut / castor oil massage<br>
+• Multani mitti + rose water pack<br>
+• Rice water rinse for hair<br><br>
+
+😴 Stress, Sleep & Energy<br>
+• Chamomile / ashwagandha tea (if suitable)<br>
+• Warm foot soak<br>
+• Deep breathing or meditation<br>
+• Early light dinner<br><br>
+
+🤧 Cold & Immunity<br>
+• Honey + ginger<br>
+• Steam inhalation<br>
+• Tulsi tea<br><br>
+
+🚨 If symptoms are severe or persistent, consult a doctor.
+    </p>
+    <button onclick="show('home')">Back</button>
+</div>
+
+<!-- ✅ UPDATED SITUATIONS PAGE -->
+<div class="page" id="situations">
+    <h2>Women Situations 💍</h2>
+
+    <div class="info-block">
+        💑 <b>Marriage</b>
+        <button onclick="toggleInfo('marriage')">More Info</button>
+        <p id="marriage" class="extra hidden">
+            Communicate openly, respect emotions, set boundaries,
+            share responsibilities equally, and seek counselling
+            if conflicts continue.
+        </p>
+    </div>
+
+    <div class="info-block">
+        🩸 <b>Periods</b>
+        <button onclick="toggleInfo('periods')">More Info</button>
+        <p id="periods" class="extra hidden">
+            Take rest, stay hydrated, use heat pads for cramps,
+            maintain hygiene, eat iron-rich food, and consult
+            a doctor if pain is severe.
+        </p>
+    </div>
+
+    <div class="info-block">
+        🤰 <b>Pregnancy</b>
+        <button onclick="toggleInfo('pregnancy')">More Info</button>
+        <p id="pregnancy" class="extra hidden">
+            Go for regular checkups, eat nutritious food,
+            avoid stress, take prescribed supplements,
+            and follow doctor’s advice.
+        </p>
+    </div>
+
+    <div class="info-block">
+        🚨 <b>Public Discomfort</b>
+        <button onclick="toggleInfo('public')">More Info</button>
+        <p id="public" class="extra hidden">
+            Move to a crowded place, trust your instincts,
+            speak up if needed, and contact help immediately.<br><br>
+            <a href="tel:181" class="call-btn">📞 Call Women Helpline (181)</a><br>
+            <a href="tel:112" class="call-btn danger">🚔 Emergency (112)</a>
+        </p>
+    </div>
+
+    <button onclick="show('home')">Back</button>
+</div>
+
+<div class="page" id="health">
+    <h2>Mental & Physical Health 🧠</h2>
+    <p>
+        You matter 💖<br>
+        Eat well<br>
+        Sleep well<br>
+        Talk to someone you trust<br>
+        Seek help when needed
+    </p>
+    <button onclick="show('home')">Back</button>
+</div>
+
+<div class="page" id="contacts">
+    <h2>Emergency Numbers 📞</h2>
+    <p>
+        Women Helpline: 181<br>
+        Police: 100<br>
+        Ambulance: 108<br>
+        Emergency: 112
+    </p>
+    <button onclick="show('home')">Back</button>
+</div>
+
+<div class="page" id="chatbot">
+    <h2>Motivation Bot 💬</h2>
+    <p id="botText">You are strong 👑</p>
+    <button onclick="motivate()">Motivate Me</button>
+    <button onclick="show('home')">Back</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
